@@ -16,7 +16,7 @@ ReleaseDate: 2025-12-17
 Installers:
   - Architecture: x64
     InstallerUrl: https://github.com/combostrap/doc-exec/releases/download/v1.1.0/combostrap-doc-exec-1.1.0-jre-x64.msi
-    InstallerSha256: 150e081c8f999da861c5908b9a6a201648347cd02d782337924d1edf3641d08d
+    InstallerSha256: 499bd76b10c72c6958a1627feac5e4f212fc823f836046c3170a0fc9ad6eeb3b
     ProductCode: 'doc-exec 1.1.0'
 ManifestType: installer
 ManifestVersion: 1.9.0
